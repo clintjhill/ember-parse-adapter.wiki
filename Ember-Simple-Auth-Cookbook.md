@@ -47,7 +47,7 @@ ParseAuthenticator = Base.extend({
       };
       return Ember.RSVP.resolve(data);
     } else {
-      return store.modelFor('user').login(store, data).then(function(user) {
+      return store.modelFor('parseUser').login(store, data).then(function(user) {
         adapter.set('sessionToken', user.get('sessionToken'));
         data = {
           userId: user.get('id'),
