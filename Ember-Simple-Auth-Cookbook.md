@@ -7,9 +7,7 @@ Create an authenticator, using something like the following:
 
 ```javascript
 import Base from 'simple-auth/authenticators/base';
-var ParseAuthenticator, ParseUser;
-
-ParseUser = EmberParseAdapter.ParseUser;
+var ParseAuthenticator;
 
 ParseAuthenticator = Base.extend({
   restore: function(data) {
